@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM hadolint/hadolint:v2.17.0-alpine AS hadolint
+FROM hadolint/hadolint:v2.18.0-alpine AS hadolint
 WORKDIR /src
 RUN --mount=target=. \
 hadolint --version && \
